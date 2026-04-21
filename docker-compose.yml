@@ -1,0 +1,8 @@
+services:
+  city-service:
+    build:
+      context: .
+    container_name: city-service
+    ports:
+      - "8000:8000"
+

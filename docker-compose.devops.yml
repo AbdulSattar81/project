@@ -1,0 +1,15 @@
+services:
+  city-service:
+    build:
+      context: .
+    container_name: city-service
+    ports:
+      - "8000:8000"
+
+  sonarqube:
+    image: sonarqube:lts-community
+    container_name: sonarqube
+    ports:
+      - "9000:9000"
+    environment:
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
